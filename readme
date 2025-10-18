@@ -1,0 +1,17 @@
+# Package Dimension
+
+Simple utilities for computing package dimensions and example programs.
+
+## Files
+- `src/java/FindLargestIndex.java` — fixed example to find index of largest element.
+- `src/java/PackageDimensions.java` — computes package outer dimensions given item size and padding.
+- `test/java/FindLargestIndexTest.java` — JUnit test (example).
+
+## How to compile and run (PowerShell)
+```powershell
+# compile
+javac -d out src\java\FindLargestIndex.java src\java\PackageDimensions.java
+
+# run example
+java -cp out FindLargestIndex
+java -cp out PackageDimensions
